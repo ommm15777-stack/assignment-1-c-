@@ -69,3 +69,18 @@
 //int pages = Convert.ToInt32(pagesText);
 //Console.WriteLine(pages); // 464
 #endregion
+#region Q9
+//string yearText = "2023";
+//int year = int.Parse(yearText);
+//Console.WriteLine(year); // 2023
+
+//string badText = "abc";
+//if (int.TryParse(badText, out int badYear))
+//{
+//    Console.WriteLine(badYear);
+//}
+//else
+//{
+//    Console.WriteLine("Invalid number");
+//}
+#endregion
