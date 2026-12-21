@@ -89,3 +89,8 @@
 //string pagesAsString = pages.ToString();
 //Console.WriteLine(pagesAsString.GetType()); 
 #endregion
+#region Q11
+//int pages = 464;
+//string pagesText = pages.ToString();
+//Console.WriteLine(pagesText.GetType()); // System.String
+#endregion
