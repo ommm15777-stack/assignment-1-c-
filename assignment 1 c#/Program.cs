@@ -117,3 +117,13 @@
 //string? title = book?.Title;
 //Console.WriteLine(title ?? "No book");
 #endregion
+#region     Q16
+//Book? book = null;
+//string? title = book?.Title;
+
+//Console.WriteLine(title ?? "Untitled");
+
+//title ??= "Untitled";
+//string finalTitle = title!; 
+//Console.WriteLine(finalTitle);
+#endregion
