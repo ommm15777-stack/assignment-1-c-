@@ -37,3 +37,20 @@
 //string pagesText = "464";
 //int pages = int.Parse(pagesText);
 #endregion
+#region Q5
+//try
+//{
+//    int numerator = 10;
+//    int denominator = 0;
+//    int result = numerator / denominator;
+//    Console.WriteLine(result);
+//}
+//catch (DivideByZeroException)
+//{
+//    Console.WriteLine("Cannot divide by zero");
+//}
+//finally
+//{
+//    Console.WriteLine("Done");
+//}
+#endregion
