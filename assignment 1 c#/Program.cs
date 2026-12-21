@@ -101,3 +101,10 @@
 
 //Console.WriteLine($"Boxed: {boxedCopies}, Unboxed: {unboxedCopies}");
 #endregion
+#region Q13
+//int? year = null;
+//Console.WriteLine(year.HasValue); 
+
+//year = 2023;
+//Console.WriteLine(year.Value);    
+#endregion
