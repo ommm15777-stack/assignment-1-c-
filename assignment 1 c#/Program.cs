@@ -127,3 +127,9 @@
 //string finalTitle = title!; 
 //Console.WriteLine(finalTitle);
 #endregion
+#region Q17
+//string? name = "Ahmed";
+//string confirmedName = name!;
+//Console.WriteLine(confirmedName);
+
+#endregion
