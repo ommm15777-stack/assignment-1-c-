@@ -108,3 +108,7 @@
 //year = 2023;
 //Console.WriteLine(year.Value);    
 #endregion
+#region Q14
+//string? reviewer = null;
+//Console.WriteLine(reviewer is null); 
+#endregion
