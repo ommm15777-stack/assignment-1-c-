@@ -84,3 +84,8 @@
 //    Console.WriteLine("Invalid number");
 //}
 #endregion
+#region Q10
+//int pages = 464;
+//string pagesAsString = pages.ToString();
+//Console.WriteLine(pagesAsString.GetType()); 
+#endregion
