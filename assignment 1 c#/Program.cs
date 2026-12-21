@@ -54,3 +54,8 @@
 //    Console.WriteLine("Done");
 //}
 #endregion
+#region Q6
+//int pages = 300;
+//double pagesAsDouble = pages;
+//Console.WriteLine(pagesAsDouble); // 300
+#endregion
