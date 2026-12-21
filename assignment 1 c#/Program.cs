@@ -94,3 +94,10 @@
 //string pagesText = pages.ToString();
 //Console.WriteLine(pagesText.GetType()); // System.String
 #endregion
+#region Q12
+//int copies = 100;
+//object boxedCopies = copies;            // Boxing
+//int unboxedCopies = (int)boxedCopies;   // Unboxing
+
+//Console.WriteLine($"Boxed: {boxedCopies}, Unboxed: {unboxedCopies}");
+#endregion
