@@ -58,19 +58,14 @@
 //int pages = 300;
 //double pagesAsDouble = pages;
 //Console.WriteLine(pagesAsDouble); // 300
+#endregion
 #region Q7
 //double price = 49.99;
 //int intPrice = (int)price;
 //Console.WriteLine(intPrice); // 49
 #endregion
-#endregion
 #region Q8
-#endregion
-#region Q9
-#endregion
-#region Q10
-#endregion
-#region Q11
-#endregion
-#region Q12
+//string pagesText = "464";
+//int pages = Convert.ToInt32(pagesText);
+//Console.WriteLine(pages); // 464
 #endregion
