@@ -112,3 +112,8 @@
 //string? reviewer = null;
 //Console.WriteLine(reviewer is null); 
 #endregion
+#region Q15
+//Book? book = null;
+//string? title = book?.Title;
+//Console.WriteLine(title ?? "No book");
+#endregion
