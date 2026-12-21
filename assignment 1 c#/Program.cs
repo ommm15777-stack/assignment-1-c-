@@ -17,3 +17,19 @@
 //    }
 //}
 #endregion
+#region Q3
+//using System;
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        Book book = new Book { Title = "Clean Code", Pages = 464 };
+
+//        Console.WriteLine(book.ToString());
+//        Console.WriteLine(book.Equals(book));   // True
+//        Console.WriteLine(book.GetHashCode());
+//        Console.WriteLine(book.GetType());      // Book
+//    }
+//}
+#endregion
